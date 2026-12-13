@@ -11,3 +11,5 @@ Here are some of my projects I've built and maintain!
 | [Transcripts](https://github.com/Gitandmaybehub/chatgpt-transcripts-mac) | Find, copy or retry your saved ChatGPT dictations. |
 | [X Video Grab](https://github.com/Gitandmaybehub/x-video-grab-chrome) | Download the X video on your screen with one click. |
 | [Pixel Pick](https://github.com/Gitandmaybehub/pixel-pick-web) | Tap a photo, get its color code. |
+| [Scrawl](https://github.com/Gitandmaybehub/scrawl) | Mark up and record your screen for an AI agent, adding a macOS mouse pen that works over Chrome Remote Desktop. |
+| [Voicebox](https://github.com/Gitandmaybehub/voicebox) | Voicebox fork adding OpenRouter cloud voice cloning, private key settings, and weekly top 15 speech models. |
