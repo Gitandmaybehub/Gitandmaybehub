@@ -4,6 +4,7 @@ Here are some of my projects I've built and maintain!
 
 | Project | What it does |
 |---|---|
+| [Flow Plus](https://github.com/Gitandmaybehub/flow-plus-mac) | Google Flow as a Mac app with outside video, image, voice, and music models in Flow's own menus, a phone view, and MCP tools. |
 | [gvoice](https://github.com/Gitandmaybehub/google-voice-mcp) | Google Voice from the command line, and as an MCP server so AI agents can read and send your texts. |
 | [Overdub](https://github.com/Gitandmaybehub/overdub) | Fix one dictated word on a Mac. Highlight it, say the new one, and it fits the sentence. |
 | [SigFree](https://github.com/Gitandmaybehub/sigfree) | Free email signature maker for Gmail, Apple Mail, iPhone Mail, Outlook and iCloud. |
